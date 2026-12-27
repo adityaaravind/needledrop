@@ -11,7 +11,7 @@ android {
         applicationId = "io.github.adityaaravind.needledrop"
         minSdk = 28 // Fire OS 7
         targetSdk = 34
-        versionCode = 1
+        versionCode = 2
         versionName = "1.0"
         buildConfigField("String", "SPOTIFY_CLIENT_ID", "\"${property("spotifyClientId")}\"")
     }
