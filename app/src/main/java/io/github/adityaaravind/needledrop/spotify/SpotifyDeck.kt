@@ -133,6 +133,7 @@ class SpotifyDeck(context: Context, private val scope: CoroutineScope) : Deck {
         scope.launch {
             try {
                 auth.finish(uri)
+                problem.value = null
             } catch (e: DeckException) {
                 problem.value = e.message
                 _link.value = Link.SignIn

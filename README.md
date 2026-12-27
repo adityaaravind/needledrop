@@ -20,7 +20,7 @@ You need a Spotify Premium account, and the Spotify app installed and logged in 
 
 2. Put the app's client ID in `gradle.properties` as `spotifyClientId=`. It is public, not a secret.
 3. Build with `./gradlew assembleRelease`. This needs JDK 17 and the Android SDK.
-4. Turn on developer options and ADB on the tablet, then run `adb install app/build/outputs/apk/release/app-release.apk`.
+4. Turn on developer options and ADB on the tablet, then run `adb -d install -r app/build/outputs/apk/release/app-release.apk`.
 5. Pair the tablet with the record player in Bluetooth settings, then open Needledrop and sign in.
 
 Builds are signed with `sideload.keystore`, which is not in git. Keep a backup: with a different key the SHA-1 changes and the installed app has to be removed before updating. Without the file, builds use your computer's debug key.
